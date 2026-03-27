@@ -1077,24 +1077,24 @@ app.abrirImpressao = orcId => {
         <div class="p-header"><div>${logoH}</div><div class="p-hinfo">${hInfo}</div></div>
         <hr class="p-div">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;">
-            <div><div style="margin-bottom:8px;"><p class="p-label">Paciente</p><p style="font-size:14px;font-weight:700;color:#013425;">${orc.paciente}</p></div><div><p class="p-label">Médico(a)</p><p style="font-size:13px;font-weight:600;color:#013425;">${orc.medico}</p></div></div>
-            <div style="text-align:right;"><div style="margin-bottom:8px;"><p class="p-label">Data</p><p style="font-size:14px;font-weight:700;color:#013425;">${fmtData}</p></div><div><p class="p-label">CRM</p><p style="font-size:13px;font-weight:600;">${orc.crm||'—'}</p></div></div>
+            <div><div style="margin-bottom:8px;"><p class="p-label">Paciente</p><p style="font-size:14px;font-weight:700;color:#111;">${orc.paciente}</p></div><div><p class="p-label">Médico(a)</p><p style="font-size:13px;font-weight:600;color:#111;">${orc.medico}</p></div></div>
+            <div style="text-align:right;"><div style="margin-bottom:8px;"><p class="p-label">Data</p><p style="font-size:14px;font-weight:700;color:#111;">${fmtData}</p></div><div><p class="p-label">CRM</p><p style="font-size:13px;font-weight:600;">${orc.crm||'—'}</p></div></div>
         </div>
         <hr class="p-gdiv">
         <div style="margin:14px 0 10px;">
             <p class="p-label">Protocolo de Tratamento</p>
-            <h1 style="font-size:22px;font-weight:700;color:#013425;margin-bottom:6px;">${orc.protocoloNome||'Proposta de Tratamento'}</h1>
-            ${descricao?`<p style="font-size:13px;color:#555;line-height:1.6;">${descricao}</p>`:''}
+            <h1 style="font-size:22px;font-weight:700;color:#111;margin-bottom:6px;">${orc.protocoloNome||'Proposta de Tratamento'}</h1>
+            ${descricao?`<p style="font-size:13px;color:#444;line-height:1.6;">${descricao}</p>`:''}
         </div>
         ${indicacao?`
         <div style="margin-bottom:12px;">
             <p class="p-label">Indicação</p>
-            <div style="background:#f9fafb;border-left:3px solid #C5A365;padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:#444;line-height:1.6;">${indicacao}</div>
+            <div style="background:#f5f5f5;border-left:3px solid #999;padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:#444;line-height:1.6;">${indicacao}</div>
         </div>`:''}
         ${beneficios?`
         <div style="margin-bottom:12px;">
             <p class="p-label">Benefícios do Tratamento</p>
-            <div style="background:#f9fafb;border-left:3px solid #013425;padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:#444;line-height:1.6;">${beneficios}</div>
+            <div style="background:#f5f5f5;border-left:3px solid #bbb;padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px;color:#444;line-height:1.6;">${beneficios}</div>
         </div>`:''}
     </div>
 
@@ -1106,15 +1106,15 @@ app.abrirImpressao = orcId => {
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;margin:6px 0 8px;">
             <div style="display:flex;align-items:baseline;gap:5px;">
                 <p class="p-label" style="margin-bottom:0;white-space:nowrap;">Paciente</p>
-                <p style="font-size:12px;font-weight:700;color:#013425;margin:0;">${orc.paciente}</p>
+                <p style="font-size:12px;font-weight:700;color:#111;margin:0;">${orc.paciente}</p>
             </div>
             <div style="display:flex;align-items:baseline;gap:5px;justify-content:flex-end;">
                 <p class="p-label" style="margin-bottom:0;white-space:nowrap;">Data</p>
-                <p style="font-size:12px;font-weight:700;color:#013425;margin:0;">${fmtData}</p>
+                <p style="font-size:12px;font-weight:700;color:#111;margin:0;">${fmtData}</p>
             </div>
             <div style="display:flex;align-items:baseline;gap:5px;">
                 <p class="p-label" style="margin-bottom:0;white-space:nowrap;">Médico(a)</p>
-                <p style="font-size:12px;font-weight:600;color:#013425;margin:0;">${orc.medico}</p>
+                <p style="font-size:12px;font-weight:600;color:#111;margin:0;">${orc.medico}</p>
             </div>
             <div style="display:flex;align-items:baseline;gap:5px;justify-content:flex-end;">
                 <p class="p-label" style="margin-bottom:0;white-space:nowrap;">CRM</p>
@@ -1122,20 +1122,20 @@ app.abrirImpressao = orcId => {
             </div>
         </div>
         <hr class="p-gdiv" style="margin:6px 0 10px;">
-        <p style="font-size:15px;font-weight:700;color:#013425;margin-bottom:8px;">${orc.protocoloNome||'Itens do Tratamento'}</p>
-        ${fasesHtml||'<p style="font-size:13px;color:#bbb;">Nenhuma fase.</p>'}
+        <p style="font-size:15px;font-weight:700;color:#111;margin-bottom:8px;">${orc.protocoloNome||'Itens do Tratamento'}</p>
+        ${fasesHtml||'<p style="font-size:13px;color:#999;">Nenhuma fase.</p>'}
         <div class="p-total" style="margin-top:10px;padding:12px 16px;">
-            <div style="display:flex;justify-content:space-between;font-size:12px;color:#a3b8b1;margin-bottom:3px;"><span>Total bruto:</span><span style="color:#fff;">${app.fmt(orc.valorBruto||0)}</span></div>
-            ${(orc.valorCortesias||0)>0?`<div style="display:flex;justify-content:space-between;font-size:12px;color:#a3b8b1;margin-bottom:3px;"><span>Cortesias:</span><span style="color:#fdba74;">- ${app.fmt(orc.valorCortesias)}</span></div>`:''}
-            ${(orc.valorCortesias||0)>0?`<div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,0.1);"><span style="color:#fff;font-weight:600;">Valor líquido:</span><span style="color:#fff;font-weight:700;">${app.fmt(liquido)}</span></div>`:'<hr style="border:none;border-top:1px solid rgba(255,255,255,0.1);margin:6px 0;">'}
-            <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px;margin-top:6px;"><span style="color:#C5A365;font-weight:600;">À Vista${orc.descAvista>0?` (${orc.descAvista}% off)`:''}:</span><span style="color:#fff;font-weight:700;font-size:16px;">${app.fmt(orc.valorAvista)}</span></div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;color:#666;margin-bottom:3px;"><span>Total bruto:</span><span style="color:#111;">${app.fmt(orc.valorBruto||0)}</span></div>
+            ${(orc.valorCortesias||0)>0?`<div style="display:flex;justify-content:space-between;font-size:12px;color:#666;margin-bottom:3px;"><span>Cortesias:</span><span style="color:#333;">- ${app.fmt(orc.valorCortesias)}</span></div>`:''}
+            ${(orc.valorCortesias||0)>0?`<div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px;padding-bottom:6px;border-bottom:1px solid #ddd;"><span style="color:#111;font-weight:600;">Valor líquido:</span><span style="color:#111;font-weight:700;">${app.fmt(liquido)}</span></div>`:'<hr style="border:none;border-top:1px solid #ddd;margin:6px 0;">'}
+            <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px;margin-top:6px;"><span style="color:#444;font-weight:600;">À Vista${orc.descAvista>0?` (${orc.descAvista}% off)`:''}:</span><span style="color:#111;font-weight:700;font-size:16px;">${app.fmt(orc.valorAvista)}</span></div>
             <div style="display:flex;justify-content:space-between;font-size:12px;">
-                <span style="color:#C5A365;font-weight:600;">Parcelado${orc.descParcelado>0?` (${orc.descParcelado}% off)`:''}:</span>
-                <span style="color:#fff;font-weight:600;">${app.fmt(orc.valorParcelado)}${parc>1?` <span style="color:#a3b8b1;">(${parc}x ${app.fmt(parcVal)})</span>`:''}</span>
+                <span style="color:#444;font-weight:600;">Parcelado${orc.descParcelado>0?` (${orc.descParcelado}% off)`:''}:</span>
+                <span style="color:#111;font-weight:600;">${app.fmt(orc.valorParcelado)}${parc>1?` <span style="color:#666;">(${parc}x ${app.fmt(parcVal)})</span>`:''}</span>
             </div>
         </div>
         <div style="text-align:center;margin-top:10px;padding-top:10px;border-top:1px solid #eee;">
-            <p style="font-size:10px;color:#aaa;">Proposta válida por 7 dias · ${cfg.nome} · Tel: ${cfg.tel} · WhatsApp: ${cfg.wpp}</p>
+            <p style="font-size:10px;color:#666;">Proposta válida por 7 dias · ${cfg.nome} · Tel: ${cfg.tel} · WhatsApp: ${cfg.wpp}</p>
         </div>
     </div>`;
 
